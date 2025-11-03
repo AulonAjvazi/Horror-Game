@@ -1,0 +1,130 @@
+body{
+    background-color: #000000;
+}
+
+h1{
+    color: white;
+    font-family: "Lora", serif;
+    font-weight: 500;
+    text-align: center;
+}
+
+h5{
+    color: white;
+    font-family: "Lora", serif;
+    font-weight: 500;
+    text-align: center;
+}
+
+.goodButton{
+    background-color: #EFECE3;
+    font-family: "Lora", serif;
+    border-radius: 8px;
+    border-width: 0;
+    cursor: pointer;
+    display: flex;
+    font-size: 14px;
+    font-weight: 500;
+    line-height: 20px;
+    list-style: none;
+    margin: 0;
+    padding: 10px 12px;
+    text-align: center;
+    transition: all 200ms;
+    vertical-align: baseline;
+    white-space: nowrap;
+    user-select: none;
+    -webkit-user-select: none;
+    touch-action: manipulation;
+    justify-self: center;
+    margin-bottom: 10px;
+}
+
+.notGoodButton{
+    background-color: #EFECE3;
+    font-family: "Lora", serif;
+    border-radius: 8px;
+    border-width: 0;
+    cursor: pointer;
+    display: flex;
+    font-size: 14px;
+    font-weight: 500;
+    line-height: 20px;
+    list-style: none;
+    margin: 0;
+    padding: 10px 12px;
+    text-align: center;
+    transition: all 200ms;
+    vertical-align: baseline;
+    white-space: nowrap;
+    user-select: none;
+    -webkit-user-select: none;
+    touch-action: manipulation;
+    justify-self: center;
+}
+
+.confirmationButtonFinal{
+    background-color: #EFECE3;
+    font-family: "Lora", serif;
+    border-radius: 8px;
+    border-width: 0;
+    cursor: pointer;
+    display: flex;
+    font-size: 14px;
+    font-weight: 500;
+    line-height: 20px;
+    list-style: none;
+    margin: 0;
+    padding: 10px 12px;
+    text-align: center;
+    transition: all 200ms;
+    vertical-align: baseline;
+    white-space: nowrap;
+    user-select: none;
+    -webkit-user-select: none;
+    touch-action: manipulation;
+    justify-self: center;
+}
+
+.remove{
+    opacity: 0;
+}
+
+.photos{
+    height: 150px;
+    width: 150px;
+    display: flex;
+    gap: 15px;
+    margin-left: 600px;
+}
+
+@media (max-width: 767px) {
+    .photos{
+    height: 150px;
+    width: 150px;
+    display: flex;
+    gap: 15px;
+    margin-left: 170px;
+    flex-direction: column;
+    }
+}
+
+@media (min-width: 768px) and (max-width: 1032px){
+    .photos{
+    height: 150px;
+    width: 150px;
+    display: flex;
+    gap: 15px;
+    margin-left: 150px;
+}
+}
+
+@media (min-width: 1024px) {
+    .photos{
+    height: 150px;
+    width: 150px;
+    display: flex;
+    gap: 15px;
+    margin-left: 590px;
+}
+}
